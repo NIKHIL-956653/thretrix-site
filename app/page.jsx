@@ -106,7 +106,7 @@ export default function Page() {
       <footer>
         <b>THRETRIX</b>
         <span>Solutions and Studios. Every project triggers the next.</span>
-        <span>© 2026 Thretrix · UAE · worldwide</span>
+        <span>© 2026 Thretrix · UAE · worldwide · <a href="/privacy-policy.html">Privacy Policy</a></span>
       </footer>
 
       <button id="fab" onClick={() => openAsk(null)}>

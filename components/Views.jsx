@@ -329,6 +329,7 @@ export function AboutView() {
 const CONTACTS = [
   { lab: "Studio", val: "thretrix@gmail.com", href: "mailto:thretrix@gmail.com", note: "Projects, services, general enquiries" },
   { lab: "Direct", val: "nikhilvijayapuri@gmail.com", href: "mailto:nikhilvijayapuri@gmail.com", note: "Nikhil, personally" },
+  { lab: "Apps & games", val: "thretrix.official@gmail.com", href: "mailto:thretrix.official@gmail.com", note: "Game support, Google Play apps and privacy questions" },
   { lab: "GitHub", val: "NIKHIL-956653", href: "https://github.com/NIKHIL-956653", note: "Public code and portfolio repos", ext: true },
   { lab: "LinkedIn", val: "Nikhil Chandra", href: "https://www.linkedin.com/in/nikhil-chandra-133ncsr200233", note: "Background and experience", ext: true },
 ];
